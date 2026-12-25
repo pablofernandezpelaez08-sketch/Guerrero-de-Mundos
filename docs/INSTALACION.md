@@ -18,11 +18,13 @@ y desactiva Lumen en los ajustes del proyecto mientras prototipas.
 ## 1. Instalar las herramientas
 
 1. **Epic Games Launcher**: descárgalo de unrealengine.com e instálalo.
-   Dentro, pestaña *Unreal Engine → Library*, instala **Unreal Engine 5.4**
-   (o una 5.x posterior; el proyecto declara 5.4 y se puede actualizar).
-2. **Visual Studio 2022** (Community, gratis): en el instalador marca la
-   carga de trabajo **«Desarrollo de juegos con C++»** (*Game development
-   with C++*). Incluye el compilador y el SDK de Windows que Unreal necesita.
+   Dentro, pestaña *Unreal Engine → Library*, instala **Unreal Engine 5.9**
+   (el proyecto declara 5.9, la versión instalada en el PC de Pablo).
+2. **Visual Studio** (Community, gratis): para UE 5.9 se recomienda
+   **Visual Studio 2026**; también sirve Visual Studio 2022 17.14 o
+   posterior. En el instalador marca la carga de trabajo
+   **«Desarrollo de juegos con C++»** (*Game development with C++*).
+   Incluye el compilador y el SDK de Windows que Unreal necesita.
 3. **Git** y **Git LFS**: instala Git, luego Git LFS desde git-lfs.com y
    ejecuta una vez en una terminal: `git lfs install`.
 
