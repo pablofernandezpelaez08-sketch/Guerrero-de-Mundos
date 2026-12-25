@@ -1,0 +1,23 @@
+# Unreal Engine
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+.vs/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Archivos generados por el editor
+Content/Collections/
+Content/Developers/
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.idea/
+*.code-workspace
