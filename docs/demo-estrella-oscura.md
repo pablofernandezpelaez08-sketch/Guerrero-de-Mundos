@@ -8,15 +8,19 @@ combate exprimido.
 ## La demo en una frase
 
 Paul, solo, frente a la Estrella Oscura manifestada en el fin del cielo.
-Ella no quiere matarlo: quiere borrarlo. Cada golpe que le acierta le quita
+**Tienen la misma estatura** (decisión de Pablo, 2026-12-26): no es un
+monstruo gigante, es una figura humanoide que le sostiene la mirada ojo a
+ojo, con el disco negro del eclipse tras la cabeza como una corona. Un
+duelo entre iguales. Ella no quiere matarlo: quiere borrarlo. Cada golpe que le acierta le quita
 color, recuerdos y nombres. Cada parry perfecto los devuelve.
 
 ## Estructura del combate (propuesta)
 
 ### Fase 1 — El Eclipse te mira
-- La Estrella Oscura es una presencia enorme: un disco negro con corona,
-  del que salen brazos de ceniza y luz negativa que golpean en ráfagas
-  de 5 a 9 golpes, con fintas y golpes retrasados.
+- La Estrella Oscura pelea a la altura de Paul: figura humanoide de su
+  misma estatura, disco negro con corona tras la cabeza, y de su sombra
+  salen brazos de ceniza y luz negativa que golpean en ráfagas de 5 a 9
+  golpes, con fintas y golpes retrasados.
 - Objetivo de la fase: aprender el ritmo. Parrys perfectos encadenados
   ganan PA, cargan la Barra Primigenia y devuelven color a la arena.
 - La arena empieza casi en blanco y negro; el único color cálido es la
@@ -107,14 +111,14 @@ La Estrella Oscura juega con las mismas reglas que Paul, a la vista:
 
 Enfoques cinematográficos por momento, nunca una cámara fija de menú:
 
-- **Turno de Paul:** plano medio tras su hombro, la Estrella Oscura enorme
-  al fondo. Al elegir habilidad, corte a primer plano de Paul (la capa, el
+- **Turno de Paul:** plano medio tras su hombro, la Estrella Oscura de frente,
+  a su misma altura, el disco del eclipse tras su cabeza. Al elegir habilidad, corte a primer plano de Paul (la capa, el
   hilo azul, los ojos según la forma) y luego seguimiento del golpe con
   zoom y hit-stop en el impacto.
 - **Apuntado libre:** cámara pegada sobre el hombro, retícula al centro,
   leve balanceo al apuntar; cada disparo sacude un poco la cámara.
 - **Turno de la Estrella Oscura:** frontal y baja, Paul de espaldas en
-  primer término y ella llenando el cielo. Las ráfagas se leen de frente,
+  primer término y ella de frente, ojo a ojo con Paul. Las ráfagas se leen de frente,
   como en Expedition 33, para que el parry sea justo.
 - **Su apuntado:** la cámara se acerca a Paul y la retícula enemiga se
   cierra sobre él; en el destello, un microzoom antes del disparo.
