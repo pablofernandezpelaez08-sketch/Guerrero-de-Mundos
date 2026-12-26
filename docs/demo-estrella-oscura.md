@@ -103,6 +103,30 @@ La Estrella Oscura juega con las mismas reglas que Paul, a la vista:
   sabes que viene algo enorme y decides si guardas tu Punto Primigenio
   para el Contraataque o intentas quebrarla antes de que lo suelte.
 
+## Cámara estilo Expedition 33 (pedido por Pablo, 2026-12-26)
+
+Enfoques cinematográficos por momento, nunca una cámara fija de menú:
+
+- **Turno de Paul:** plano medio tras su hombro, la Estrella Oscura enorme
+  al fondo. Al elegir habilidad, corte a primer plano de Paul (la capa, el
+  hilo azul, los ojos según la forma) y luego seguimiento del golpe con
+  zoom y hit-stop en el impacto.
+- **Apuntado libre:** cámara pegada sobre el hombro, retícula al centro,
+  leve balanceo al apuntar; cada disparo sacude un poco la cámara.
+- **Turno de la Estrella Oscura:** frontal y baja, Paul de espaldas en
+  primer término y ella llenando el cielo. Las ráfagas se leen de frente,
+  como en Expedition 33, para que el parry sea justo.
+- **Su apuntado:** la cámara se acerca a Paul y la retícula enemiga se
+  cierra sobre él; en el destello, un microzoom antes del disparo.
+- **Parry perfecto:** zoom rápido a Paul, tiempo casi detenido un
+  instante, chispas del color de su forma. La cadena de parrys acerca la
+  cámara golpe a golpe; el contraataque sale con travelling lateral.
+- **Primigenios:** cinemática corta con cortes: primer plano, plano
+  general de la arena perdiendo o recuperando color, impacto. «Nunca
+  existió» termina en plano fijo y silencio: el hueco gris donde estaba.
+- **Muerte:** la cámara se aleja despacio mientras el color se apaga.
+  «EL COLOR SE APAGA». Reintento instantáneo, sin cargar.
+
 ## Qué se construye y qué no
 
 Se construye:
