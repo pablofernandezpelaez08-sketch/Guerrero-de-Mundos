@@ -1,4 +1,4 @@
-#include "Characters/GDMEnemyCharacter.h"
+﻿#include "Characters/GDMEnemyCharacter.h"
 #include "Combat/GDMCombatantComponent.h"
 #include "GameFramework/CharacterMovementComponent.h"
 

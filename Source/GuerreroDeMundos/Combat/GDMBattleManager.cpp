@@ -1,4 +1,4 @@
-#include "Combat/GDMBattleManager.h"
+﻿#include "Combat/GDMBattleManager.h"
 #include "Combat/GDMCombatantComponent.h"
 #include "Characters/GDMEnemyCharacter.h"
 

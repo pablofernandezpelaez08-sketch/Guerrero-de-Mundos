@@ -1,4 +1,4 @@
-#include "Combat/GDMCombatantComponent.h"
+﻿#include "Combat/GDMCombatantComponent.h"
 
 UGDMCombatantComponent::UGDMCombatantComponent()
 {
