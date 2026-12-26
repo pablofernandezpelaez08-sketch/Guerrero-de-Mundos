@@ -62,6 +62,26 @@ Como el apuntado libre de Expedition 33, adaptado al Filo del Desdén:
   Barra Primigenia. Con la forma roja, los disparos queman pero suben el
   Eclipse. Con la dorada, son más lentos y devuelven color.
 
+## La Estrella Oscura también apunta (pedido por Pablo, 2026-12-26)
+
+El apuntado libre es de los dos. En su turno, la Estrella Oscura también
+apunta a Paul, y el jugador lo ve venir, pero rápido:
+
+- Aparece su retícula sobre Paul: un ojo negro con corona que se cierra
+  sobre él y una línea fina de luz negativa que barre la arena buscándolo.
+- La retícula se mueve y duda —fintas: apunta, se desvía, vuelve— y en el
+  último instante se fija y destella. Ese destello, con un sonido agudo
+  de la melodía cortándose, es la señal del disparo.
+- El disparo es rapidísimo, pero el instante es legible: parry perfecto en
+  el destello y Paul **devuelve el disparo** a un punto débil de la
+  Estrella Oscura. Parry bueno lo desvía. Fallar cuesta mucha salud y
+  color: la pantalla se desatura de golpe.
+- En la fase 2 las copias también apuntan: varias retículas a la vez,
+  solo una destella de verdad cada vez; hay que leer cuál.
+- En la fase 3 la retícula casi no duda: se fija casi al instante y la
+  ventana se acorta. Es el mismo lenguaje visual que el apuntado de Paul,
+  vuelto contra él.
+
 ## Qué se construye y qué no
 
 Se construye:
