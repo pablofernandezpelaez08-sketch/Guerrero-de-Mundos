@@ -82,6 +82,27 @@ apunta a Paul, y el jugador lo ve venir, pero rápido:
   ventana se acorta. Es el mismo lenguaje visual que el apuntado de Paul,
   vuelto contra él.
 
+## Su barra de maná se ve, y la IA decide (pedido por Pablo, 2026-12-26)
+
+La Estrella Oscura juega con las mismas reglas que Paul, a la vista:
+
+- Su barra de PA (maná) es **visible** bajo su salud: 10 rombos, igual que
+  la de Paul. El jugador siempre sabe cuánto puede gastar ella.
+- Gana PA acertando golpes y disparos; los parrys perfectos de Paul se los
+  niegan. Gasta PA en ráfagas largas, disparos de apuntado libre y
+  técnicas; su Luz negativa y su «Nunca existió» contra Paul cuestan lo
+  mismo que los de Paul.
+- **La IA decide cuándo saltar su turno.** Si le faltan PA para lo que
+  quiere, puede pasar: no ataca, gana PA extra y el Eclipse sube un poco.
+  Saltar no es gratis: al pasar queda expuesta, su Fractura se llena más
+  rápido con cada golpe y el color vuelve un poco a la arena.
+- También puede farolear: guardar PA varios turnos para que temas el
+  Primigenio, y gastarlos de golpe en una ráfaga larguísima o en tres
+  disparos seguidos.
+- Leer su barra es parte del combate: si la ves ahorrar hacia los 10 PA,
+  sabes que viene algo enorme y decides si guardas tu Punto Primigenio
+  para el Contraataque o intentas quebrarla antes de que lo suelte.
+
 ## Qué se construye y qué no
 
 Se construye:
