@@ -154,6 +154,33 @@ los ha robado de sus recuerdos. Pero con más agresividad y más engaño:
   siguiente golpe. La IA adapta los ritmos a tu parry, dentro de patrones
   justos y aprendibles: engaña, pero nunca miente sin señal.
 
+## Una IA que administra, no que ataca y ya (pedido por Pablo, 2026-12-26)
+
+Su turno no es «ejecuta un ataque y pasa». Es un turno completo como el
+de Paul, dirigido por una IA que piensa en varios turnos:
+
+- **Presupuesto:** al empezar su turno decide un plan según su PA, su
+  salud, la salud y los PA de Paul, sus Puntos Primigenios y la fase.
+  Puede encadenar varias acciones gastando PA —disparo, cambio de forma,
+  ráfaga— y parar cuando le convenga, guardando el resto.
+- **Reservas:** mantiene una reserva intocable si está preparando un
+  Primigenio; solo la rompe si Paul queda a tiro de ejecución o si su
+  Fractura está a punto de llenarse y necesita presionar.
+- **Lee a Paul:** si Paul guarda un Punto Primigenio, evita soltar la Luz
+  negativa y lo tienta con ráfagas para que lo gaste en contraatacar;
+  si Paul está a 0 PA, presiona sin miedo porque no puede curarse ni
+  responder; si Paul ahorra hacia los 10 PA, intenta robarle un nombre
+  o quebrarlo antes.
+- **Farol y castigo:** a veces ahorra dos turnos seguidos para que temas
+  el «Nunca existió» y juegues a la defensiva, y luego gasta todo en
+  presión. Otras veces gasta pronto para que te confíes, y salta turno
+  justo cuando esperabas el golpe grande.
+- **Aprende dentro del combate:** registra cuándo paras (pronto, tarde,
+  perfecto) y ajusta ritmos y fintas; si abusas del apuntado a un punto
+  débil, lo protege cambiando de forma o interponiendo una copia.
+- Todo lo que decide se ve: su barra baja y sube en pantalla, y cada
+  gasto tiene su animación. La inteligencia se lee, no se esconde.
+
 ## Qué se construye y qué no
 
 Se construye:
