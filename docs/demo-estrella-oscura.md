@@ -94,8 +94,8 @@ La Estrella Oscura juega con las mismas reglas que Paul, a la vista:
   la de Paul. El jugador siempre sabe cuánto puede gastar ella.
 - Gana PA acertando golpes y disparos; los parrys perfectos de Paul se los
   niegan. Gasta PA en ráfagas largas, disparos de apuntado libre y
-  técnicas; su Luz negativa y su «Nunca existió» contra Paul cuestan lo
-  mismo que los de Paul.
+  técnicas; sus dos Primigenios cuestan lo mismo que los de Paul. El
+  tercero, el más caro, no lo tiene (ver abajo).
 - **La IA decide cuándo saltar su turno.** Si le faltan PA para lo que
   quiere, puede pasar: no ataca, gana PA extra y el Eclipse sube un poco.
   Saltar no es gratis: al pasar queda expuesta, su Fractura se llena más
@@ -144,8 +144,13 @@ los ha robado de sus recuerdos. Pero con más agresividad y más engaño:
   en la UI aparecen como «———» hasta que Paul las reconoce parándolas.
 - Su Nombrar no cura: **roba un nombre**. Si entra, Paul pierde un
   Recuerdo y la pantalla pierde color.
-- Sus Primigenios son los de Paul: la octava estrella apagada, el Desdén
-  sin dueño, y su «Nunca existió» contra Paul si lo deja bajo el 30%.
+- Tiene **dos de los tres Ataques Primigenios** de Paul: la octava
+  estrella apagada y el Desdén sin dueño. **No tiene el más caro**
+  (decisión de Pablo, 2026-12-26): el «Nunca existió» de 10 PA que
+  ejecuta borrando del mundo es solo de Paul. Ella puede borrar mundos,
+  pero no puede borrarle a él así; por eso necesita ganarle a golpes,
+  robándole nombres. Su IA lo sabe: ahorra para sus dos Primigenios,
+  nunca para un tercero que no existe, y teme el tuyo.
 - **Más golpes y más engaño que Paul:** ráfagas más largas, fintas que
   imitan la señal de un golpe y se cancelan en un disparo de apuntado,
   golpes que parecen el último y no lo son, pausas que invitan a parar
@@ -172,7 +177,7 @@ de Paul, dirigido por una IA que piensa en varios turnos:
   responder; si Paul ahorra hacia los 10 PA, intenta robarle un nombre
   o quebrarlo antes.
 - **Farol y castigo:** a veces ahorra dos turnos seguidos para que temas
-  el «Nunca existió» y juegues a la defensiva, y luego gasta todo en
+  su Primigenio caro y juegues a la defensiva, y luego gasta todo en
   presión. Otras veces gasta pronto para que te confíes, y salta turno
   justo cuando esperabas el golpe grande.
 - **Aprende dentro del combate:** registra cuándo paras (pronto, tarde,
