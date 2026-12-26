@@ -41,6 +41,27 @@ color, recuerdos y nombres. Cada parry perfecto los devuelve.
   ejecutando a la Estrella Oscura cuando está bajo el 30%: no muere,
   deja de haber existido. El color vuelve de golpe.
 
+## Apuntado libre (pedido por Pablo, 2026-12-26)
+
+Como el apuntado libre de Expedition 33, adaptado al Filo del Desdén:
+
+- En tu turno, mantén el botón de apuntar: la cámara pasa sobre el hombro
+  de Paul y aparece una retícula libre. Apuntas donde quieras, no a un
+  objetivo de menú.
+- Cada disparo es un corte de luz del Filo y cuesta **1 PA**. Puedes
+  gastar varios PA seguidos o guardarlos para habilidades y Primigenios:
+  la misma economía de siempre, ahora también con puntería.
+- La Estrella Oscura tiene **puntos débiles** visibles solo al apuntar:
+  la corona del eclipse, el ojo negro del centro y, en la fase 2, el hilo
+  azul en la muñeca equivocada de cada copia. Acertar un punto débil hace
+  mucho más daño y llena la Fractura; fallar el punto débil apenas rasca.
+- En la fase 2 el apuntado libre es también cómo eliges objetivo: apuntas
+  a la copia que quieres romper, sin menús.
+- Propuesta: acertar un punto débil con la forma plateada marca al jefe
+  (el archivo no miente) y el siguiente parry perfecto carga el doble la
+  Barra Primigenia. Con la forma roja, los disparos queman pero suben el
+  Eclipse. Con la dorada, son más lentos y devuelven color.
+
 ## Qué se construye y qué no
 
 Se construye:
