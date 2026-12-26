@@ -131,6 +131,29 @@ Enfoques cinematográficos por momento, nunca una cámara fija de menú:
 - **Muerte:** la cámara se aleja despacio mientras el color se apaga.
   «EL COLOR SE APAGA». Reintento instantáneo, sin cargar.
 
+## Su repertorio es el de Paul, corrompido (pedido por Pablo, 2026-12-26)
+
+La Estrella Oscura puede ejecutar **los mismos ataques que Paul**, porque
+los ha robado de sus recuerdos. Pero con más agresividad y más engaño:
+
+- Su básico es la **Lección de Maren al revés**: el mismo combo de Paul,
+  pero con golpes extra intercalados y el último golpe a veces retrasado,
+  a veces adelantado, a veces doble.
+- Cambia de forma como Paul —dorada apagada, roja en llamas negras,
+  plateada sin runas— y usa sus habilidades con los nombres borrados:
+  en la UI aparecen como «———» hasta que Paul las reconoce parándolas.
+- Su Nombrar no cura: **roba un nombre**. Si entra, Paul pierde un
+  Recuerdo y la pantalla pierde color.
+- Sus Primigenios son los de Paul: la octava estrella apagada, el Desdén
+  sin dueño, y su «Nunca existió» contra Paul si lo deja bajo el 30%.
+- **Más golpes y más engaño que Paul:** ráfagas más largas, fintas que
+  imitan la señal de un golpe y se cancelan en un disparo de apuntado,
+  golpes que parecen el último y no lo son, pausas que invitan a parar
+  pronto y castigan el parry anticipado.
+- Aprende: si Paul para siempre en el mismo instante, ella retrasa el
+  siguiente golpe. La IA adapta los ritmos a tu parry, dentro de patrones
+  justos y aprendibles: engaña, pero nunca miente sin señal.
+
 ## Qué se construye y qué no
 
 Se construye:
